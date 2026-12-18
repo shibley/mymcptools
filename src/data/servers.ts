@@ -41402,6 +41402,19 @@ const _serversPart32: MCPServer[] = [
     install_checked: '2026-10-10',
     isNew: true,
   },
+  {
+    slug: 'health-vietnam',
+    name: 'Health Vietnam',
+    description: 'Zero-auth Streamable HTTP Remote MCP server exposing 5 read-only clinical and health knowledge tools across 8 live languages, a 2-level medical knowledge graph, and 37 stateless calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure), paired with 5 installable SKILL.md agent skills.',
+    author: 'Health Vietnam',
+    github_url: 'https://github.com/healthvietnam/healthvietnam.com',
+    website_url: 'https://healthvietnam.com/en/ai-agent',
+    categories: ['api', 'search', 'memory'],
+    integrations: ['claude-desktop', 'cursor', 'vs-code', 'windsurf', 'cline'],
+    install_type: 'remote',
+    install_command: 'claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp',
+    isNew: true,
+  },
 ];
 
 export const servers: MCPServer[] = [..._serversPart1, ..._serversPart2, ..._serversPart3, ..._serversPart4, ..._serversPart5, ..._serversPart6, ..._serversPart7, ..._serversPart8, ..._serversPart9, ..._serversPart10, ..._serversPart11, ..._serversPart12, ..._serversPart13, ..._serversPart14, ..._serversPart15, ..._serversPart16, ..._serversPart17, ..._serversPart18, ..._serversPart19, ..._serversPart20, ..._serversPart21, ..._serversPart22, ..._serversPart23, ..._serversPart24, ..._serversPart25, ..._serversPart26, ..._serversPart27, ..._serversPart28, ..._serversPart29, ..._serversPart30, ..._serversPart31, ..._serversPart32];
