@@ -41402,6 +41402,22 @@ const _serversPart32: MCPServer[] = [
     install_checked: '2026-10-10',
     isNew: true,
   },
+  {
+    slug: 'craftcamp-web-intel',
+    name: 'CraftCamp Web Intelligence',
+    description: 'Ten hosted Streamable HTTP web-intelligence MCP servers on Apify ( Actor start fee, /mo free credit, OAuth 2.1 or Bearer token): Career Site ATS Jobs, Domain Enricher & DNS Hygiene, Shopify Store Leads & Apps, llms.txt & AI Crawler SEO/GEO/AEO Audit, App Store & Google Play Reviews, Google News & RSS Markdown, Polymarket & Kalshi Odds, SEC EDGAR Filings, Substack & Apple Podcasts, and Chrome/Firefox/VS Code/WP Extensions.',
+    author: 'CraftCamp1',
+    github_url: 'https://github.com/CraftCamp1/apify-mcp-servers',
+    source_verified: true,
+    verification: 'live',
+    website_url: 'https://craftcamp1.github.io/apify-mcp-servers/',
+    categories: ['scraping', 'analytics', 'data'],
+    integrations: ['claude-desktop', 'claude-code', 'cursor', 'vs-code', 'windsurf', 'cline'],
+    install_type: 'remote',
+    install_command: 'claude mcp add --transport http craftcamp-web-intel "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel"',
+    install_checked: '2026-12-06',
+    isNew: true,
+  },
 ];
 
 export const servers: MCPServer[] = [..._serversPart1, ..._serversPart2, ..._serversPart3, ..._serversPart4, ..._serversPart5, ..._serversPart6, ..._serversPart7, ..._serversPart8, ..._serversPart9, ..._serversPart10, ..._serversPart11, ..._serversPart12, ..._serversPart13, ..._serversPart14, ..._serversPart15, ..._serversPart16, ..._serversPart17, ..._serversPart18, ..._serversPart19, ..._serversPart20, ..._serversPart21, ..._serversPart22, ..._serversPart23, ..._serversPart24, ..._serversPart25, ..._serversPart26, ..._serversPart27, ..._serversPart28, ..._serversPart29, ..._serversPart30, ..._serversPart31, ..._serversPart32];

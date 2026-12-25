@@ -352,6 +352,13 @@ export const remoteEndpoints: RemoteEndpoint[] = [
     expected_auth: false,
     source: 'kallax.io/llms.txt "MCP servers" (no account or API key)',
   },
+  {
+    slug: 'craftcamp-web-intel',
+    url: 'https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel',
+    transport: 'streamable-http',
+    expected_auth: true,
+    source: 'github.com/CraftCamp1/apify-mcp-servers (10 hosted Apify Actors, OAuth 2.1 or Bearer token)',
+  },
 ];
 
 export const remoteEndpointBySlug: Map<string, RemoteEndpoint> = new Map(
